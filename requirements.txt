@@ -13,7 +13,7 @@ gast==0.7.0
 google-pasta==0.2.0
 grpcio==1.86.1
 gunicorn==27.0.1
-h5py==3.14.0
+
 idna==3.22
 joblib==1.6.0
 keras==3.16.0
